@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-sage-50 font-sans text-ink antialiased; }
+  h1, h2, h3 { @apply font-display font-medium tracking-tight; }
+  :focus-visible { outline: 2px solid theme("colors.sage.700"); outline-offset: 3px; }
+}
